@@ -1,0 +1,1 @@
+EXEC obtener_total_despachado_por_parte;
