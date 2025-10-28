@@ -1,0 +1,7 @@
+a. Persisten los aumentos en departamentos 100 y 80.
+b. Las filas eliminadas no se pierden, se restauran por el ROLLBACK TO B.
+c. Puedes verificar con
+
+SELECT  FROM employees WHERE department_id IN (50, 80, 100);
+
+Antes y después del COMMIT.
