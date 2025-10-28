@@ -1,0 +1,6 @@
+a. La segunda sesión quedó bloqueada porque el registro estaba bloqueado por una transacción activa en la primera sesión.
+b. El comando que libera los bloqueos es COMMIT o ROLLBACK.
+c. Las vistas del diccionario que muestran bloqueos son:
+SELECT * FROM v$locked_object;
+SELECT * FROM dba_blockers;
+SELECT * FROM dba_waiters;

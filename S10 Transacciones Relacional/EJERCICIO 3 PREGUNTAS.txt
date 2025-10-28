@@ -1,0 +1,3 @@
+a. Se debe garantizar la atomicidad, porque ambas operaciones (update e insert) deben suceder o ninguna.
+b. Si hay error antes del COMMIT, el ROLLBACK deshace todo.
+c. La integridad se asegura con restricciones de clave foránea (employee_id en JOB_HISTORY referencia a EMPLOYEES).

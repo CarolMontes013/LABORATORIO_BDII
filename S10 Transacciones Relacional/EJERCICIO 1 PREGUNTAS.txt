@@ -1,0 +1,3 @@
+a. El departamento 90 mantiene los cambios.
+b. El ROLLBACK TO punto1 deshace solo lo ocurrido después del savepoint.
+c. Si se ejecuta ROLLBACK sin SAVEPOINT, se revierten todos los cambios no confirmados.
